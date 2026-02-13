@@ -13,10 +13,10 @@ public class Message {
 		// TODO - START
 
         if(data == null ){
-            throw new IllegalArgumentException("For lang melding");
+            throw new IllegalArgumentException("Data kan ikke væære null");
         }
         if(data.length > 127){
-            throw new IllegalArgumentException("For lang melding");
+            throw new IllegalArgumentException("Over 127");
         }
         this.data = data;
 
