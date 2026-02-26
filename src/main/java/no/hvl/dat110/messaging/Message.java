@@ -9,7 +9,7 @@ public class Message {
 
 	// construction a Message with the data provided
 	public Message(byte[] data) {
-		
+		//Ferdig prosjekt
 		// TODO - START
 
         if(data == null ){
